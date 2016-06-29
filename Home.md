@@ -39,13 +39,13 @@ See our [google calendar](https://www.google.com/calendar/embed?src=epl.pdx%40gm
 
 ## Workshops
 
-There are a some of *great* prototyping and electronics skills workshops available at our PSU sister lab, the Laboratory for Interconnected Devices (L.I.D.)  Topics include 2D CAD (KiCAD, EagleCAD, Altium), 3D CAD (Solidworks & Onshore), Soldering (intro, intermediate & advanced), and Circuit Testing.
+There are a some of *great* prototyping and electronics skills workshops available at our PSU sister lab, the *Laboratory for Interconnected Devices*.  Topics include: 2D CAD (KiCAD, EagleCAD, Altium), 3D CAD (Solidworks & Onshore), Soldering (intro, intermediate & advanced), and Circuit Testing.
 
 The [Intro to Soldering](https://github.com/psu-epl/psu-epl.github.com/wiki/Soldering-Workshop) workshop is great for those just getting started with electronics!
 
 Each workshop is capped at 10 participants on a first come first serve basis.
 
-Please visit the L.I.D. [Workshops](https://github.com/psu-epl/psu-epl.github.com/wiki/Workshops) page for more information. 
+Please visit their [Workshops](https://github.com/psu-epl/psu-epl.github.com/wiki/Workshops) page for more information. 
 
 ## Procedures
 
