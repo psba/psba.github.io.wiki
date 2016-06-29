@@ -1,20 +1,24 @@
 # Portland State Business Accelerator - The Nerdery
 
 **What:** The Nerdery is an electronics prototyping, testing and debugging lab build with the special needs of startups in mind. We have
-. equipment for 3D prototyping (laser cutter, 3D printer, etc.)
-. precision prototype assembly (stencil printer, manual pick & place, reflow oven)
-. precision soldering equipment
-. equipment for electronics debugging (logic analyzers, oscilloscopes, etc.)
-. equipment for electronics testing (programable power supplies, 
-. other useful tools for prototype evaluation (IR camera, power logger, serial data loggers)
-. 
+* Equipment for 3D prototyping (laser cutter, 3D printer, etc.)
+* Precision PCB assembly (stencil printer, manual pick & place, reflow oven)
+* Precision SMT soldering and rework equipment
+* Equipment for electronics debugging (logic analyzers, oscilloscopes, etc.)
+* Equipment for electronics testing (programable power supplies, programmable current sinks)
+* Other useful tools for prototype evaluation (IR camera, power logger, serial data loggers)
+* Many, many other handy tools 
 
+**Where:** We're located in the lower level of the PSBA Building (2828 SW Corbett Avenue).
 
-**Where:** We're located in room 84-20 in the basement of PSU's Fourth Avenue Building ("FAB", 1900 SW 4th Avenue).
+**Who:** The lab is currently open to all PSBA Tenants and their Staff, and to greater Portland area startups upon approval.
 
-**Who:** Because of our limited size and resources, the L.I.D. is currently only open to PSU students, faculty and staff. That said, we're actively looking for community mentors as well, so please contact us if you're an engineer in industry and are interested in helping out with the coolest lab, ever.
+**How:** Here's how you use the lab: 
 
-**How:** Here's how you use the lab: 1) read the write-up and directions on the piece of equipment you want to get trained on, 2) during office hours, go get trained on that equipment. Once you've been trained, you can come in during any office hours and use that equipment. Once you've been trained on all the equipment, you're eligible to become a PSU manager, and get card key access! Here's [more about becoming a manager] (https://github.com/psu-epl/psu-epl.github.com/wiki/Becoming-an-L.I.D.-Manager). When you're done, [Pay with credit card](https://github.com/psu-epl/psu-epl.github.com/wiki/Checkout).
+1. Read the instructions on the equipment you want to use in this wiki.
+2. Schedule a training session via email to accelerator@pdx.edu
+3. Once you’re trained on a piece of equipment, you can come in during PSBA business hours and request access at the front desk. 
+   * PSBA Tenants are granted 24 hour access.
 
 ## [Schedule](https://www.google.com/calendar/embed?src=epl.pdx%40gmail.com&ctz=America/Los_Angeles)
 
@@ -24,7 +28,7 @@ See our [google calendar](https://www.google.com/calendar/embed?src=epl.pdx%40gm
 *Remember, please read about the equipment BEFORE coming in and getting trained on it!*
 
 - [[Stratasys Mojo 3D printer (FDM)|Mojo 3D Printer SOP]]
-- [[Full Spectrum Engineering Laser Pro24x12|lasercutter]]
+- [[Full Spectrum H-Series 20x12 Desktop CO2 Laser|lasercutter]]
 - [[LPKF S63 Printed Circuit Board Router|LPKF]]
 - [[AccurateCNC A406 Printed Circuit Board Router|A406]]
 - [[LPKF MiniContact-RS plating tank|LPKF-MiniContac-RS-Plating-Tank]]
@@ -42,13 +46,10 @@ See our [google calendar](https://www.google.com/calendar/embed?src=epl.pdx%40gm
 - [[Material Properties|Material database]]
 - [[Material / Consumable Sources|Material sources database]]
 
-
 ## Detailed L.I.D. Information
 
-- [[Info for our illustrious faculty and Staff|PSU-Faculty-and-Staff-FAQs]]
-- The [[administrative roles|epl-roles]] of the lab.
 - [[Lab policies|epl-policies]]
-- [[L.I.D. Safety Protocols|safety-protocols]]
-- [[Some example projects made in the L.I.D.!|example-projects]]
+- [[Safety Protocols|safety-protocols]]
+- [[Some example projects made at the Nerdery!|example-projects]]
 - [[Things to get]]
 - [[3D Scanning|3Dscanning]]
