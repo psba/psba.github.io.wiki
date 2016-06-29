@@ -10,7 +10,9 @@
 * Other useful tools for prototype evaluation (IR camera, power logger, serial data loggers)
 * Many, many other handy tools 
 
-**Where:** We're located in the lower level of the PSBA Building (2828 SW Corbett Avenue, Portland, Oregon 97201).  It can be tricky to find PSBA the first time (but easy & convenient after that!) so we *highly* recommend checking out the [directions](http://www.pdx.edu/accelerator/directions) page before you visit!
+**Where:** We're located in the lower level of the PSBA Building (2828 SW Corbett Avenue, Portland, Oregon 97201).  
+
+* It can be tricky to find PSBA the first time (but easy & convenient after that!) so we *highly* recommend checking out the [directions](http://www.pdx.edu/accelerator/directions) page before you visit!
 
 **Who:** The lab is currently open to all PSBA Tenants and their Staff, and to greater Portland area startups upon approval.
 
@@ -21,9 +23,6 @@
 3. Once you’re trained on a piece of equipment, you can come in during PSBA business hours and request access at the front desk. 
    * PSBA Tenants are granted 24 hour access.
 
-## [Schedule](https://www.google.com/calendar/embed?src=epl.pdx%40gmail.com&ctz=America/Los_Angeles)
-
-See our [google calendar](https://www.google.com/calendar/embed?src=epl.pdx%40gmail.com&ctz=America/Los_Angeles). A live view of the calendar is on the window display in the lab, and on our [home page](http://psu-epl.github.io/)
 ## Equipment
 
 *Remember, please read about the equipment BEFORE coming in and getting trained on it!*
@@ -39,13 +38,13 @@ See our [google calendar](https://www.google.com/calendar/embed?src=epl.pdx%40gm
 
 ## Workshops
 
-There are a some of *great* prototyping and electronics skills workshops available at our PSU sister lab, the *Laboratory for Interconnected Devices*.  Topics include: 2D CAD (KiCAD, EagleCAD, Altium), 3D CAD (Solidworks & Onshore), Soldering (intro, intermediate & advanced), and Circuit Testing.
+There are a some of *great* prototyping and electronics skills workshops available at our PSU sister lab, the [Laboratory for Interconnected Devices](http://psu-epl.github.io).  
+
+Topics include: 2D CAD (KiCAD, EagleCAD, Altium), 3D CAD (Solidworks & Onshore), Soldering (intro, intermediate & advanced), and Circuit Testing.
 
 The [Intro to Soldering](https://github.com/psu-epl/psu-epl.github.com/wiki/Soldering-Workshop) workshop is great for those just getting started with electronics!
 
-Each workshop is capped at 10 participants on a first come first serve basis.
-
-Please visit their [Workshops](https://github.com/psu-epl/psu-epl.github.com/wiki/Workshops) page for more information. 
+Each workshop is capped at 10 participants on a first come first serve basis.  Please visit their [Workshops](https://github.com/psu-epl/psu-epl.github.com/wiki/Workshops) page for more information. 
 
 ## Procedures
 
