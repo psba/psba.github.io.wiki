@@ -1,6 +1,14 @@
-# PSU Laboratory for Interconnected Devices
+# Portland State Business Accelerator - The Nerdery
 
-**What:** The L.I.D. is a lab for rapidly prototyping *electronics* projects. With a motto of "bits to atoms", the L.I.D. is here to allow you walk in with PCB and 3D CAD files and walk out with a fully functioning piece of electronics in an enclosure.
+**What:** The Nerdery is an electronics prototyping, testing and debugging lab build with the special needs of startups in mind. We have
+. equipment for 3D prototyping (laser cutter, 3D printer, etc.)
+. precision prototype assembly (stencil printer, manual pick & place, reflow oven)
+. precision soldering equipment
+. equipment for electronics debugging (logic analyzers, oscilloscopes, etc.)
+. equipment for electronics testing (programable power supplies, 
+. other useful tools for prototype evaluation (IR camera, power logger, serial data loggers)
+. 
+
 
 **Where:** We're located in room 84-20 in the basement of PSU's Fourth Avenue Building ("FAB", 1900 SW 4th Avenue).
 
