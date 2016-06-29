@@ -1,4 +1,4 @@
-# Portland State Business Accelerator - The Nerdery
+# The Nerdery at the Portland State Business Accelerator
 
 **What:** The Nerdery is an electronics prototyping, testing and debugging lab build with the special needs of startups in mind. We have
 * Equipment for 3D prototyping (laser cutter, 3D printer, etc.)
