@@ -56,7 +56,7 @@ Each workshop is capped at 10 participants on a first come first serve basis.  P
 - [[Material Properties|Material database]]
 - [[Material / Consumable Sources|Material sources database]]
 
-## Detailed L.I.D. Information
+## Detailed Information
 
 - [[Lab policies|epl-policies]]
 - [[Safety Protocols|safety-protocols]]
