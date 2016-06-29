@@ -12,10 +12,6 @@ Each workshop is capped at 10 participants on a first come first serve basis.
 
 Example topics are shown below -- please visit the L.I.D. ["Workshops"](https://github.com/psba/psba.github.io/wiki/Workshops) page for more information. 
 
-## Hard Skills
-
-### Software:
-
 #### 2D CAD 
 
  * KiCAD
