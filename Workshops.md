@@ -10,7 +10,7 @@ There are a some of *great* electronics skills workshops available at our PSU si
 
 Each workshop is capped at 10 participants on a first come first serve basis.
 
-Example topics are shown below -- please visit the L.I.D. ["Workshops"](https://github.com/psba/psba.github.io/wiki/Workshops) page for more information. 
+Example topics are shown below -- please visit the L.I.D. [Workshops](https://github.com/psu-epl/psu-epl.github.com/wiki/Workshops) page for more information. 
 
 #### 2D CAD 
 
