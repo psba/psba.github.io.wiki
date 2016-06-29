@@ -37,6 +37,7 @@ See our [google calendar](https://www.google.com/calendar/embed?src=epl.pdx%40gm
 - [[Torch T200N+ reflow oven|Torch T200N Reflow Oven]]
 - Misc Hand tools, including drill press, saws, etc.
 
+## Workshops
 
 There are a some of *great* prototyping and electronics skills workshops available at our PSU sister lab, the Laboratory for Interconnected Devices (L.I.D.)  Topics include 2D CAD (KiCAD, EagleCAD, Altium), 3D CAD (Solidworks & Onshore), Soldering (intro, intermediate & advanced), and Circuit Testing.
 
