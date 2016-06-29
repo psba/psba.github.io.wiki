@@ -10,7 +10,7 @@
 * Other useful tools for prototype evaluation (IR camera, power logger, serial data loggers)
 * Many, many other handy tools 
 
-**Where:** We're located in the lower level of the PSBA Building (2828 SW Corbett Avenue).
+**Where:** We're located in the lower level of the PSBA Building (2828 SW Corbett Avenue, Portland, Oregon 97201).  It can be tricky to find PSBA the first time (but easy & convenient after that!) so we *highly* recommend checking out the [directions](http://www.pdx.edu/accelerator/directions) page before you visit!
 
 **Who:** The lab is currently open to all PSBA Tenants and their Staff, and to greater Portland area startups upon approval.
 
@@ -40,7 +40,7 @@ See our [google calendar](https://www.google.com/calendar/embed?src=epl.pdx%40gm
 
 There are a some of *great* prototyping and electronics skills workshops available at our PSU sister lab, the Laboratory for Interconnected Devices (L.I.D.)  Topics include 2D CAD (KiCAD, EagleCAD, Altium), 3D CAD (Solidworks & Onshore), Soldering (intro, intermediate & advanced), and Circuit Testing.
 
-We highly recommend the [Intro to Soldering](https://github.com/psu-epl/psu-epl.github.com/wiki/Soldering-Workshop) workshop for those just getting started with electronics!
+The [Intro to Soldering](https://github.com/psu-epl/psu-epl.github.com/wiki/Soldering-Workshop) workshop is great for those just getting started with electronics!
 
 Each workshop is capped at 10 participants on a first come first serve basis.
 
