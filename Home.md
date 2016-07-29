@@ -27,13 +27,10 @@
 
 *Remember, please read about the equipment BEFORE coming in and getting trained on it!*
 
-- [[Stratasys Mojo 3D printer (FDM)|Mojo 3D Printer SOP]]
+- [[Lulzbot Taz6 3D printer (FDM)|3d-printer]]
 - [[Full Spectrum H-Series 20x12 Desktop CO2 Laser|lasercutter]]
-- [[LPKF S63 Printed Circuit Board Router|LPKF]]
-- [[AccurateCNC A406 Printed Circuit Board Router|A406]]
-- [[LPKF MiniContact-RS plating tank|LPKF-MiniContac-RS-Plating-Tank]]
-- [[Soldering Equipment|Soldering Equipment]]
-- [[Torch T200N+ reflow oven|Torch T200N Reflow Oven]]
+- [[Soldering Equipment|soldering]]
+- [[ControLeo 2 reflow oven|controleo2]]
 - Misc Hand tools, including drill press, saws, etc.
 
 ## Workshops
