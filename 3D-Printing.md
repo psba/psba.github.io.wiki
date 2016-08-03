@@ -4,7 +4,7 @@
 
 ## Overview
 
-We have one of the awesome [Lulzbot Taz 6 3D Printer](https://www.lulzbot.com/store/printers/lulzbot-taz-6) with the following features:
+We have one awesome [Lulzbot Taz 6 3D Printer](https://www.lulzbot.com/store/printers/lulzbot-taz-6) with the following features:
 
  - *Cura Lulzbot Edition* customized software for slicing and control
  - 280mm x 280mm x 250mm (11 in x 11 in x 9.8in), self-leveling print area 
