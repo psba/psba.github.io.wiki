@@ -31,7 +31,7 @@ A great filament for everyday prototyping or production use. This co-polyester f
  - [Safety Data Sheet](http://colorfabb.com/files/Eastman_SDS-Eastman-Amphora(TM)3D-Polymer-AM3300.pdf)
  - [Conformity](http://colorfabb.com/files/Eastman_PRIS-Eastman-Amphora(TM)3D-Polymer-AM3300.pdf)
 
-# Semi-Flex
+# [Semi-Flex](https://www.lulzbot.com/store/filament/semiflex) by [Fenner Drives](http://www.fennerdrives.com/ninjatek/_/semiflex/)
 
 SemiFlex is a semi-hard flexible filament that comes in several different colors that have a slight sheen after after being 3D printed.  It has a slightly more rigid composition than traditional NinjaFlex, allowing for increased tensile strength.
 
@@ -62,23 +62,6 @@ https://ninjatek.com/resources/print-quality-troubleshooting-guide/
  - [Safety Data Sheet](https://ninjatek.com/wp-content/uploads/2016/05/SDS-SemiFlex-rev0.pdf)
  - [Technical Data Sheet](https://ninjatek.com/wp-content/uploads/2016/05/SemiFlex-TDS.pdf)
  - [Chemical Resistance Data](https://ninjatek.com/wp-content/uploads/2016/05/SemiFlex_CR.pdf)
-
-# [nGen](https://www.lulzbot.com/store/filament/ngen) by [ColorFabb](http://ngen.colorfabb.com)
-
-A great filament for everyday prototyping or production use. This co-polyester filament by colorFabb brings together strength and precision, and is optimized for desktop 3D printing.  It handles complex models well, including bridging gaps, holes, and overhangs. 
-
-#### Features
-
- - Eastman Amphora™ 3300 3D polymer
- - Low odor, styrene-free
- - Exhibits minimal warping
- - Responds well to post-processing techniques like sanding.
-
-#### Data Sheets
-
- - [Technical Data Sheet](http://colorfabb.com/files/AmphoraAM3300-TDS.pdf)
- - [Safety Data Sheet](http://colorfabb.com/files/Eastman_SDS-Eastman-Amphora(TM)3D-Polymer-AM3300.pdf)
- - [Conformity](http://colorfabb.com/files/Eastman_PRIS-Eastman-Amphora(TM)3D-Polymer-AM3300.pdf)
 
 # [T-glase](https://www.lulzbot.com/store/filament/t-glase) by Taulman(http://www.taulman3d.com/index.html)
 
