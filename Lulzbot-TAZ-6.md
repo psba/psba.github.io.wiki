@@ -35,19 +35,24 @@ Just check the USB cable on the Taz and make sure it goes where you want it.
 
 ## Tool Heads
 
-We have three tool heads available for Taz 6 printing.  Please carefully follow the appropriate installation guide for the toolhead you want to use. 
-
-**Please** also re-install the default (super-easy-to-use single extruder) toolhead and firmware when done with your fancy prints!
+We have three tool heads available for Taz 6 printing.  
 
  - The default LulzBot Hexagon Hot End Tool Head with 0.50mm Nozzle
- - One [LulzBot TAZ Dual Extruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-dual-extruder-tool-head-v2) [Intallation Guide](https://ohai.lulzbot.com/project/TAZ-6-dual-extruder-v2-tool-head-installation/accessories/)
- - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2) [Installation Guide](https://ohai.lulzbot.com/project/lulzbot-taz6-flexydually-tool-head-v2-installation/accessories/)
+ - One [LulzBot TAZ Dual Extruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-dual-extruder-tool-head-v2)
+ - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2) -- 
 
 The Dual Extruder tool head lets you create prints with two colors.
 
 You can also use it to create single-color prints with dissolvable supports.  See [[Printing with Dissolvable Supports|disolvable3dp]]
 
 The Flexy tool head lets you create flexible prints using Fenner Drives' [Ninjaflex](https://www.lulzbot.com/store/filament/ninjaflex) and [Semi-Flex](https://www.lulzbot.com/store/filament/semiflex) filaments.
+
+Please carefully follow the appropriate installation guide for the toolhead you want to use. 
+
+[Dual Extruder Installation Guide](https://ohai.lulzbot.com/project/TAZ-6-dual-extruder-v2-tool-head-installation/accessories/)
+[Flexy Extruder Installation Guide](https://ohai.lulzbot.com/project/lulzbot-taz6-flexydually-tool-head-v2-installation/accessories/)
+
+**Please** remember to re-install the default (super-easy-to-use single extruder) toolhead and firmware when done with your fancy prints!
 
 ## Troubleshooting
 
