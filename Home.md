@@ -27,7 +27,7 @@
 
 *Remember, please read about the equipment BEFORE coming in and getting trained on it!*
 
-- [[Lulzbot Taz6 3D printer (FDM)|3d-printer]]
+- [[Lulzbot Taz6 3D printer (FDM)|Lulzbot TAZ 6]]
 - [[Full Spectrum H-Series 20x12 Desktop CO2 Laser|lasercutter]]
 - [[Soldering Equipment|soldering]]
 - [[ControLeo 2 reflow oven|controleo2]]
