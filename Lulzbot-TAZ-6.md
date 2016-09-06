@@ -7,6 +7,8 @@
 We have one awesome [Lulzbot Taz 6 3D Printer](https://www.lulzbot.com/store/printers/lulzbot-taz-6) with the following features:
 
  - *Cura Lulzbot Edition* customized software for slicing and control
+ - Self-leveling and self-cleaning
+ - Dual opposing cooling fans for 
  - 280mm x 280mm x 250mm (11 in x 11 in x 9.8in), self-leveling print area 
  - Heated borosilicate glass bed covered with PEI print surface
  - Top Print Speed: 200 mm/sec (7.9 in/sec)
@@ -33,11 +35,13 @@ Just check the USB cable on the Taz and make sure it goes where you want it.
 
 ## Tool Heads
 
-We have three tool heads available for Taz 6 printing:
+We have three tool heads available for Taz 6 printing.  Please carefully follow the appropriate installation guide for the toolhead you want to use. 
+
+**Please** also re-install the default (super-easy-to-use single extruder) toolhead and firmware when done with your fancy prints!
 
  - The default LulzBot Hexagon Hot End Tool Head with 0.50mm Nozzle
- - One [LulzBot TAZ Dual Extruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-dual-extruder-tool-head-v2)
- - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2)
+ - One [LulzBot TAZ Dual Extruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-dual-extruder-tool-head-v2) [Intallation Guide](https://ohai.lulzbot.com/project/TAZ-6-dual-extruder-v2-tool-head-installation/accessories/)
+ - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2) [Installation Guide](https://ohai.lulzbot.com/project/lulzbot-taz6-flexydually-tool-head-v2-installation/accessories/)
 
 The Dual Extruder tool head lets you create prints with two colors.
 
@@ -55,3 +59,6 @@ Just in case, however, here are some great trouble-shooting guides:
  - [Getting Better Prints Guide](http://support.3dverkstan.se/article/30-getting-better-prints)
  - [Print Quality Troubleshooting](https://www.simplify3d.com/support/print-quality-troubleshooting/)
 
+And, of course, the Lulzbot support forums:
+
+ - [Lulzbot Forums](https://forum.lulzbot.com)
