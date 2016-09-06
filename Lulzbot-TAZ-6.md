@@ -8,7 +8,7 @@ We have one awesome [Lulzbot Taz 6 3D Printer](https://www.lulzbot.com/store/pri
 
  - *Cura Lulzbot Edition* customized software for slicing and control
  - Self-leveling and self-cleaning
- - Dual opposing cooling fans for 
+ - Dual (opposing) cooling fans to prevent wall slewing
  - 280mm x 280mm x 250mm (11 in x 11 in x 9.8in), self-leveling print area 
  - Heated borosilicate glass bed covered with PEI print surface
  - Top Print Speed: 200 mm/sec (7.9 in/sec)
