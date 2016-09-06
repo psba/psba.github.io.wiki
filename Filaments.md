@@ -2,9 +2,13 @@
 
 # 3D Printing Filaments
 
-The Nerdery stocks a healthy supply of filaments available for your use!  
+The Nerdery stocks a healthy supply of filaments available for your use.  You can, of course, also purchase and bring in your own filament spools.
 
-Here's a list, sorted by preference.  Feel free to request others!
+TAZ 6 Supported Materials: ABS, PLA, HIPS, PVA, wood filled filaments, Polyester (Tritan), PETT, bronze, copper, stainless steel-filled filaments, Polycarbonate, Nylon, PETG, conductive PLA and ABS, UV luminescent filaments, PCTPE, PC-ABS, Alloy 910, and more every day.
+
+Discouraged Materials: 3D printing with carbon fiber filaments is *not* recommended at this time because carbon fiber filaments can degrade both the nozzle and hot end of the LulzBot TAZ 6 Tool Head.
+
+Here's a list of filaments we stock at the Nerdery.  Feel free to request others!
 
 # [nGen](https://www.lulzbot.com/store/filament/ngen) by [ColorFabb](http://ngen.colorfabb.com)
 
