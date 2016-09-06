@@ -39,7 +39,7 @@ We have three tool heads available for Taz 6 printing.
 
  - The default LulzBot Hexagon Hot End Tool Head with 0.50mm Nozzle
  - One [LulzBot TAZ Dual Extruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-dual-extruder-tool-head-v2)
- - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2) -- 
+ - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2)
 
 The Dual Extruder tool head lets you create prints with two colors.
 
