@@ -67,7 +67,7 @@ https://ninjatek.com/resources/print-quality-troubleshooting-guide/
  - [Technical Data Sheet](https://ninjatek.com/wp-content/uploads/2016/05/SemiFlex-TDS.pdf)
  - [Chemical Resistance Data](https://ninjatek.com/wp-content/uploads/2016/05/SemiFlex_CR.pdf)
 
-# [T-glase](https://www.lulzbot.com/store/filament/t-glase) by Taulman(http://www.taulman3d.com/index.html)
+# [T-glase](https://www.lulzbot.com/store/filament/t-glase) by [Taulman](http://www.taulman3d.com/index.html)
 
 T-glase 3D prints well while also offering a high degree of translucence. Models printed in t-glase have a great surface finish, can reflect light well, and depending on the part geometry, can even shimmer and gleam. One of the more exciting characteristics of this filament is it's ability to act as a light pipe to transmit light.
 
@@ -98,7 +98,7 @@ T-glase 3D prints well while also offering a high degree of translucence. Models
  - [Safety Data Sheet](http://devel.lulzbot.com/filament/MSDS/taulman/msds_taulman_pet_t-glase.pdf)
 
 
-# [NinjaFlex](https://www.lulzbot.com/store/filament/ninjaflex) by Fenner Drives
+# [NinjaFlex](https://www.lulzbot.com/store/filament/ninjaflex) by [Fenner Drives](http://www.fennerdrives.com/ninjatek/_/3d/)
 
 Made from a specially formulated thermoplastic polyurethane (TPU) material, this patented technology boasts a low-tack, easy-to-feed texture. The result is uniquely flexible, strong prints ideal for direct-drive extruders.  NinjaFlex comes in many colors that have a beautiful, strong sheen after being 3D printed. 
 
