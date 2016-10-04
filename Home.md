@@ -9,6 +9,7 @@
 * Equipment for electronics testing (programable power supplies, programmable current sinks)
 * Other useful tools for prototype evaluation (IR camera, power logger, serial data loggers)
 * Many, many other handy tools 
+* A great reference library with all the classic electronics textbooks
 
 **Where:** We're located in the lower level of the PSBA Building (2828 SW Corbett Avenue, Portland, Oregon 97201).  
 
@@ -29,9 +30,19 @@
 
 - [[Lulzbot Taz6 3D printer (FDM)|Lulzbot TAZ 6]]
 - [[Full Spectrum H-Series 20x12 Desktop CO2 Laser|lasercutter]]
-- [[Soldering Equipment|soldering]]
+- [[FLIR E-4 Infrared Camera|flire4]]
+- [[Keithley 2450 Source-Measure Unit|keithly2450]] for precision power measurements
+- [[Agilent HP 6627A four output, 3-quadrant power supply|agilent6627a]]
+- [[Tektronix 3034 Mixed Signal Oscilloscope (Analog/Digital)|tek3034]] with embedded application modules
+- [[Tektronix 2225 Analog Oscilloscope|tek2225]]
+- [[RedPitaya FPGA Open Source Monitor & Control Tool|redpitaya]]
+- [[Papillio FPGA Development Board|papillio]] with analog, digital and video interface shields
+- [[Precision Soldering Equipment|soldering]]
 - [[ControLeo 2 reflow oven|controleo2]]
-- Misc Hand tools, including drill press, saws, etc.
+- Logic Analyzers and Embedded Logging boards
+- AC & DC Power Supplies, including a fully Isolated [Variac](https://en.wikipedia.org/wiki/Autotransformer)
+- Hand tools, including drill press, saws, etc.
+
 
 ## Workshops
 
