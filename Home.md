@@ -30,13 +30,13 @@
 
 - [[Lulzbot Taz6 3D printer (FDM)|Lulzbot TAZ 6]]
 - [[Full Spectrum H-Series 20x12 Desktop CO2 Laser|lasercutter]]
-- [[FLIR E-4 Infrared Camera|flire4]]
 - [[Keithley 2450 Source-Measure Unit|keithly2450]] for precision power measurements
 - [[Agilent HP 6627A four output, 3-quadrant power supply|agilent6627a]]
 - [[Tektronix 3034 Mixed Signal Oscilloscope (Analog/Digital)|tek3034]] with embedded application modules
 - [[Tektronix 2225 Analog Oscilloscope|tek2225]]
 - [[RedPitaya FPGA Open Source Monitor & Control Tool|redpitaya]]
 - [[Papillio FPGA Development Board|papillio]] with analog, digital and video interface shields
+- [[FLIR High Resolution Infrared Camera|flir]]
 - [[Precision Soldering Equipment|soldering]]
 - [[ControLeo 2 reflow oven|controleo2]]
 - Logic Analyzers and Embedded Logging boards
