@@ -39,7 +39,7 @@ We have three tool heads available for Taz 6 printing.
 
  - The default LulzBot Hexagon Hot End Tool Head with 0.50mm Nozzle
  - One [LulzBot TAZ Dual Extruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-dual-extruder-tool-head-v2).  
- - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2).   [Installation Guide](https://ohai.lulzbot.com/project/flexystruder-v2-install-lulzbot-taz-6/accessories/)
+ - One [LulzBot TAZ Flexystruder Tool Head v2](https://www.lulzbot.com/store/tool-heads/lulzbot-taz-flexystruder-tool-head-v2).
 
 The Dual Extruder tool head lets you create prints with two colors.
 
@@ -50,6 +50,7 @@ The Flexy tool head lets you create flexible prints using Fenner Drives' [Ninjaf
 Please carefully follow the appropriate installation guide for the toolhead you want to use. 
 
 [Dual Extruder Installation Guide](https://ohai.lulzbot.com/project/TAZ-6-dual-extruder-v2-tool-head-installation/accessories/)
+
 [Flexy Extruder Installation Guide](https://ohai.lulzbot.com/project/lulzbot-taz6-flexydually-tool-head-v2-installation/accessories/)
 
 **Please** remember to re-install the default (super-easy-to-use single extruder) toolhead and firmware when done with your fancy prints!
